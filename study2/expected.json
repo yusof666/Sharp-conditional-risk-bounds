@@ -1,0 +1,14 @@
+{
+ "exact.json": "f54984cee968573ef0b3a77f88c7ac1f9caaf88de48a6367e5c71ddaa07957d9",
+ "batches.csv": "ca1c67aa7335ebccf0e1c87a421d1f3ff366058f1a6f030f8cd4a61bd988d6f7",
+ "heldout.csv": "e0fb4fc9c6d05fb573945efba417dd80ffd01d8c72d19a23b43340c7f64ef27d",
+ "pilot_sweep.csv": "faee2aa1a61be3bc55dc29f38899d14d95d2247d1c930f0fbf0f90729f731f14",
+ "stress.csv": "8f534bddd70a9df2715f46d0fbc1ae15e6924f4a2a9c08bb5938ec141f62e1d3",
+ "arms.csv": "b212fa1c232e5f6316d0b7ffa565d93d31754c818ac4a05d7bea38e170ebea9d",
+ "details.csv": "305a3f094ac24e786d49c9e33ed2d9a9a2286fb021c9e3e5dce6b934d8785bbc",
+ "pairs.csv": "b0bfb585ee29606cb1b73d9f21bfb73d7474e5a8e9e04089437385a788c33c25",
+ "temporal.json": "63b91e653f4414061582094ca3e792f30a833fa9c6765aa3f5fde49e6df17de8",
+ "value.csv": "cf8c2005978639eaf863371945092dd8a5d9846edb4ce00e8ef69bbe1a3563fe",
+ "pilot_distribution.csv": "ac9e570c55a0a50f86cbc1c2a21a89614d271809bde5e181b609e27b8f631c44",
+ "summary.svg": "4f96330adfa232c76f857485a7dcea66c6832287e1e837d56d8eb49d000077e4"
+}

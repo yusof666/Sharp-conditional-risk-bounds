@@ -1,0 +1,17 @@
+{
+ "pilot": 13,
+ "certified": false,
+ "true_target": true,
+ "passed": false,
+ "first_releases": 18,
+ "first_errors": 0,
+ "first_net": 382,
+ "deployment_net": 0,
+ "skipped_pilot_net": 309,
+ "expected_pilot_net": 339.0175062518154,
+ "expected_target_total": 317.31750251216994,
+ "expected_net_per_incoming": 0,
+ "target_R": 0.7574170878580475,
+ "target_E": 0.009943186169149834,
+ "conditional": 0.013127755273212628
+}
